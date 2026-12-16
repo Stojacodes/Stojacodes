@@ -1,29 +1,25 @@
-I’m interested in how AI can enhance human capacities—not only by automating tasks, but by helping people learn, think, decide and act with greater agency.
+## How can we govern ourselves in an age of increasingly capable AI?
 
-My work follows that question from individual understanding to collective judgment. I design and build working prototypes to explore where AI can genuinely extend human capability, and where it needs to remain bounded by human values and oversight.
+If I sent an AI to a meeting on my behalf, it might well make a better case for my views than I could. It might also spend two hours defending a position I’d have abandoned ten minutes in.
 
-## My work
+I’m interested in whether AI could give more of us a say in decisions we currently leave to a handful of people. I started Deliberate to build and test different ways of doing that.
 
-### Learnscape — AI for learning
+## The Augmented Assembly
 
-[Learnscape]([url](https://learnscape-ai.netlify.app)) explored whether generative AI could turn curiosity into a structured route through knowledge. Starting from a topic or question, the prototype generated an accessible video course designed to help someone enter an unfamiliar subject and develop their understanding.
+With a grant from the Cosmos Institute, I built the Augmented Assembly and ran two experiments. In small groups, 62 people had to decide how to split £575 between 14 London organisations. One group’s decision would be drawn at random to determine where the money went.
 
-The project began with frustration at switching between youtube videos with little structure. It then evolved based on the question: **can AI make high-quality, self-directed learning easier to begin and sustain?**
+In one experiment, people briefed AI representatives who negotiated on their behalf. In the other, people talked it through themselves and an AI suggested how to split the money.
 
-### Deliberate — AI for judgment and coordination
+Of the 30 people in the second experiment, 24 voted for the AI’s first proposal straight away. Only 13 thought it reflected the conversation they’d just had.
 
-Deliberate extends that enquiry from learning alone to reasoning and acting together. It is an independent research project exploring how deliberation and agentic AI can be combined without asking people to give up their judgment.
+What I’m still trying to work out is whether the AI had found a compromise people were happy with, or whether I’d made it too easy to say yes.
 
-The current experiments investigate how people can articulate goals, surface disagreement and form shared mandates before delegating work to AI agents. The aim is not simply more capable automation, but warranted autonomy: systems that remain faithful to the people they act for and strengthen, rather than displace, human understanding.
+Next I’d like to see what happens if the AI representatives negotiate first and bring people together over the points they can’t agree on. Could a thousand people decide on one budget that way?
 
-Learnscape asked how AI might help a person navigate knowledge. Deliberate asks how it might help people navigate one another—and then coordinate agents around what they actually mean.
 
-## What I’m exploring now
-
-- Deliberation as an interface for human–AI coordination
-- Shared mandates, value alignment and trustworthy delegation
-- AI systems that increase understanding rather than conceal complexity
-- Product and research methods for testing emerging forms of human agency
+## Earlier projects
+- Group travel planning was an early test of whether a group of friends could brief an AI to plan a holiday they’d all want to go on.
+- Learnscape was my first full app. I got fed up with jumping between YouTube tutorials, so I built something that creates organised modular courses based on what you search for from YouTube videos.
 
 ## Writing
 
