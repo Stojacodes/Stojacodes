@@ -1,8 +1,8 @@
-## How can we govern ourselves in an age of increasingly capable AI?
+# How can we govern ourselves in an age of increasingly capable AI?
 
 If I sent an AI to a meeting on my behalf, it might well make a better case for my views than I could. It might also spend two hours defending a position I’d have abandoned ten minutes in.
 
-I’m interested in whether AI could give more of us a say in decisions we currently leave to a handful of people. I started Deliberate to build and test different ways of doing that.
+I’m interested in whether AI could give more of us a say in decisions we currently leave to a handful of people. I started [Deliberate](https://www.deliberate.network/) to build and test different ways of doing that.
 
 ## The Augmented Assembly
 
@@ -16,12 +16,14 @@ What I’m still trying to work out is whether the AI had found a compromise peo
 
 Next I’d like to see what happens if the AI representatives negotiate first and bring people together over the points they can’t agree on. Could a thousand people decide on one budget that way?
 
+[Watch four AI representatives negotiate](https://www.deliberate.network/assembly/replay/ofY6bU34PVt9ovVsCO3e1w) · [Read the pilot findings](https://www.deliberate.network/#findings)
 
 ## Earlier projects
-- Group travel planning was an early test of whether a group of friends could brief an AI to plan a holiday they’d all want to go on.
-- Learnscape was my first full app. I got fed up with jumping between YouTube tutorials, so I built something that creates organised modular courses based on what you search for from YouTube videos.
+
+- [Group travel planning](https://www.deliberate.network/travel) was an early test of whether a group of friends could brief an AI to plan a holiday they’d all want to go on.
+- [Learnscape](https://github.com/Stojacodes/Learnscape) was my first full app. I got fed up with jumping between YouTube tutorials, so I built something that puts them in an order you can work through.
 
 ## Writing
 
-- [Beyond Automated Politics: A Response](https://democraticfuturist.substack.com/p/beyond-automated-politics-a-response) — the argument that led to Deliberate
-- [We don't know what we want and neither does AI](https://open.substack.com/pub/democraticfuturist/p/we-dont-know-what-we-want-and-neither?r=6a4bjp&utm_campaign=post&utm_medium=web) - A write up of my expeirments so far
+- [Beyond Automated Politics](https://democraticfuturist.substack.com/p/beyond-automated-politics-a-response)
+- [We don’t know what we want and neither does AI](https://democraticfuturist.substack.com/p/we-dont-know-what-we-want-and-neither)
